@@ -1,14 +1,8 @@
-def pr(a: int) -> bool:
-    if a < 2:
-        return False
-    for i in range(2, int(a**0.5) + 1):
-        if a % i == 0:
-            return False
-    return True
+def fact(n: int) -> int:
+    if n <= 1:
+        return 1
+    return n * fact(n - 1)
 
 
-n = int(input("Введите число: "))
-if pr(n):
-    print(f"Число {n} простое")
-else:
-    print(f"Число {n} не является простым")
+n = int(input("Введите ваше число: "))
+print(f"Факториал числа {n}: {fact(n)}")

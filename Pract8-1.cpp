@@ -1,22 +1,13 @@
 #include <iostream>
-#include <cmath>
-using namespace std;
-bool pr(int a){
-    if(a<2){return false;}
-    for(int i=2; i<sqrt(a); ++i){
-        if(a%i==0){return false;}
-    }
-    return true;
+long long fact(int n){
+    if(n<=1){return 1;}
+    return n*fact(n-1);
 }
+using namespace std;
 int main(){
     int n;
     cout << "Введите ваше число: ";
     cin >> n;
-    if (pr(n)){
-        cout << "Число " << n << " простое\n"; 
-    } 
-    else{
-        cout << "Число " << n << " не является простым\n";
-    }
+    cout << "Факториал числа " << n << ": " << fact(n) << "\n";
     return 0;
 }
